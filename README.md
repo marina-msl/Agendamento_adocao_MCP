@@ -50,7 +50,11 @@ src/
 Este projeto trabalha em conjunto com:
 - [Adoção](https://github.com/marina-msl/Adocao) - Projeto principal de adoção de cães
 
-## 📝 License
+## � Referências
+
+- [Your First Spring AI](https://spring.io/blog/2025/05/20/your-first-spring-ai-1) - Tutorial oficial do Spring sobre Spring AI
+
+## �📝 License
 
 MIT
 
